@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_research/
+Disallow: /_tools/
+Sitemap: https://doha0519-wq.github.io/parkroche-seoulone/sitemap.xml
