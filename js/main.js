@@ -146,7 +146,10 @@ if($('#calcBox')){seg('cType','t');seg('cProd','p');seg('cPpl','n');calc();
 (function(){var v=$('#heroVid');if(!v)return;
   var c=navigator.connection||{};if(c.saveData||/(^|-)(2g|3g)$/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   function start(){var port=matchMedia('(max-width:900px) and (orientation:portrait)').matches;v.src=v.getAttribute(port?'data-m':'data-pc');
-    v.addEventListener('playing',function(){v.classList.add('on')},{once:true});var p=v.play();if(p&&p['catch'])p['catch'](function(){})}
+    v.addEventListener('playing',function(){v.classList.add('on')});
+    /* 낮→밤 타임랩스가 끝나면 포스터로 천천히 사라졌다가 다시 처음부터 */
+    v.addEventListener('ended',function(){v.classList.remove('on');setTimeout(function(){v.currentTime=0;var q=v.play();if(q&&q['catch'])q['catch'](function(){})},1800)});
+    var p=v.play();if(p&&p['catch'])p['catch'](function(){})}
   if(D.readyState==='complete')setTimeout(start,800);else window.addEventListener('load',function(){setTimeout(start,800)})})();
 
 /* 외부 링크는 새 창 + noreferrer 보장 */

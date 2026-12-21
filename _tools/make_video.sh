@@ -1,4 +1,5 @@
 #!/bin/bash
+# (사용 안 함: 대문 영상은 make_timelapse.py로 교체됨. 옛 영상을 다시 만들 때만 사용)
 # 히어로 루프 영상(12초, 무음) — 공식 CG 3장 천천히 확대 + 페이드. 저장소 최상위에서 실행.
 set -e
 cd _research/official_img; O=../../media

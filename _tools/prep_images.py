@@ -72,13 +72,9 @@ for out, (src, y) in AI.items():
     sizes[out] = save(im, f'img/full/{out}.jpg', 1600)
     save(im, f'img/thumb/{out}-s.jpg', 600, q=76, limit=80)
 
-# 히어로 포스터: PC 16:9 (공식 조감도), 모바일 9:16 (공식 타워 투시도)
+# 히어로 포스터: PC 16:9 (공식 조감도). 모바일 포스터(media/hero-poster-m.jpg)는 make_timelapse.py가 영상 첫 장면으로 만듦
 h = flat(OF + 'svis1.jpg')  # 1920x960
 save(h, 'media/hero-poster.jpg', 1600, q=66, limit=170)
-t = flat(OF + 'overview-img.jpg')  # 670x968
-cw = round(968 * 9 / 16)
-t = t.crop(((670 - cw) // 2, 0, (670 - cw) // 2 + cw, 968)).resize((450, 800), Image.LANCZOS)  # 느린 3G 3초 목표로 60KB 안쪽
-save(t, 'media/hero-poster-m.jpg', 450, q=55, limit=68)
 
 # OG 이미지 1200x630
 F = lambda w, s: ImageFont.truetype(f'{T}/Pretendard-{w}.otf', s)
