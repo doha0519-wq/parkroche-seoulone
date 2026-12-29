@@ -397,7 +397,7 @@ def header(home=""):
 def footer():
     return f'''<footer class="ft">
   <div class="wrap">
-    <p class="ft-op"><b>본 사이트는 입주상담사 김대한(케이디에이치컴퍼니)이 운영하는 상담 안내 페이지이며 공식 홈페이지가 아닙니다.</b> 상담 <a href="tel:{PHONE}">{PHONE}</a> · <a href="tel:{PHONE2}">{PHONE2}</a></p>
+    <p class="ft-op"><b>본 사이트는 입주상담팀장 김대한(케이디에이치컴퍼니)이 운영하는 상담 안내 페이지이며 공식 홈페이지가 아닙니다.</b> 상담 <a href="tel:{PHONE}">{PHONE}</a> · <a href="tel:{PHONE2}">{PHONE2}</a></p>
     <p class="ft-biz">케이디에이치컴퍼니 · 실버타운연구소 · 대표 김대한 · 사업자등록번호 714-24-01759 · 주소 서울 강서구 공항대로58가길 46-2, 204호(등촌동, 션밸리)</p>
     <p class="ft-src">자료 출처: 파크로쉬 서울원 공식 홈페이지(<a href="https://parkroche-seoulone.com/" target="_blank" rel="noopener noreferrer">parkroche-seoulone.com</a>) · 시행·시공 IPARK현대산업개발 / 공식 문의 {OFFICIAL_TEL} / 갤러리 서울시 노원구 마들로1길 45 / 현장 서울시 노원구 화랑로45길 145 일원</p>
     <ul class="ft-nt">
@@ -410,7 +410,7 @@ def footer():
   </div>
 </footer>
 <div class="pvd" id="pvd" role="dialog" aria-modal="true" aria-labelledby="pvdT" hidden><div class="pvd-in"><h3 id="pvdT">개인정보 수집·이용 안내</h3>
-  <dl><dt>수집 항목</dt><dd>성함, 연락처 (선택: 입주 인원, 희망 타입, 방문 희망 갤러리·날짜)</dd><dt>목적</dt><dd>상담 전화 안내, 갤러리 방문 예약 확인, 자료 전달</dd><dt>보유 기간</dt><dd>상담 신청 후 1년 이내 (요청 시 즉시 삭제)</dd><dt>운영자</dt><dd>입주상담사 김대한 (케이디에이치컴퍼니) · {PHONE}</dd></dl>
+  <dl><dt>수집 항목</dt><dd>성함, 연락처 (선택: 입주 인원, 희망 타입, 방문 희망 갤러리·날짜)</dd><dt>목적</dt><dd>상담 전화 안내, 갤러리 방문 예약 확인, 자료 전달</dd><dt>보유 기간</dt><dd>상담 신청 후 1년 이내 (요청 시 즉시 삭제)</dd><dt>운영자</dt><dd>입주상담팀장 김대한 (케이디에이치컴퍼니) · {PHONE}</dd></dl>
   <button type="button" class="btn b-main pvd-x">닫기</button></div></div>'''
 
 
@@ -432,9 +432,9 @@ def verify_meta():
 SAME_AS = [x for x in (BLOG, CHANNEL, LAB_PR, KAKAO) if x]
 AGENT_LD = {"@context": "https://schema.org", "@type": "RealEstateAgent", "@id": SITE_URL + "#agent",
             "name": "파크로쉬 서울원 입주상담 · 실버타운연구소",
-            "description": "입주상담사 김대한(케이디에이치컴퍼니)이 운영하는 파크로쉬 서울원 상담 안내 사이트입니다. 공식 홈페이지가 아닙니다.",
+            "description": "입주상담팀장 김대한(케이디에이치컴퍼니)이 운영하는 파크로쉬 서울원 상담 안내 사이트입니다. 공식 홈페이지가 아닙니다.",
             "url": SITE_URL, "telephone": "+82-1666-9389", "image": SITE_URL + "img/og-pr.jpg",
-            "founder": {"@type": "Person", "name": "김대한", "jobTitle": "입주상담사"},
+            "founder": {"@type": "Person", "name": "김대한", "jobTitle": "입주상담팀장"},
             "parentOrganization": {"@type": "Organization", "name": "케이디에이치컴퍼니", "brand": "실버타운연구소", "url": LAB},
             "address": {"@type": "PostalAddress", "addressCountry": "KR"},  # TODO: 사업장 주소 확정 시 streetAddress 추가
             "areaServed": ["서울특별시 노원구", "서울특별시"], "sameAs": SAME_AS}
@@ -447,8 +447,8 @@ PLACE_LD = {"@context": "https://schema.org", "@type": "ApartmentComplex", "name
 
 SITE_LD = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "@id": SITE_URL + "#website", "url": SITE_URL, "name": "파크로쉬 서울원 입주상담", "inLanguage": "ko-KR",
-     "description": "입주상담사 김대한이 운영하는 파크로쉬 서울원 보증금·월 생활비·상담 안내 (공식 홈페이지 아님)", "publisher": {"@id": SITE_URL + "#agent"}},
-    {"@type": "Person", "@id": SITE_URL + "#consultant", "name": "김대한", "jobTitle": "입주상담사", "telephone": "+82-1666-9389",
+     "description": "입주상담팀장 김대한이 운영하는 파크로쉬 서울원 보증금·월 생활비·상담 안내 (공식 홈페이지 아님)", "publisher": {"@id": SITE_URL + "#agent"}},
+    {"@type": "Person", "@id": SITE_URL + "#consultant", "name": "김대한", "jobTitle": "입주상담팀장", "telephone": "+82-1666-9389",
      "worksFor": {"@type": "Organization", "name": "케이디에이치컴퍼니", "url": LAB}, "sameAs": SAME_AS}]}
 
 
@@ -467,17 +467,17 @@ FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
 
 # ───────────────────────── 하위 페이지 (정적, 색인·백링크 착지점) ─────────────────────────
 SUBPAGES = {
-    "cost.html": ("파크로쉬 서울원 보증금·월 생활비 총정리 (70·73·80㎡) | 입주상담사 김대한",
+    "cost.html": ("파크로쉬 서울원 보증금·월 생활비 총정리 (70·73·80㎡) | 입주상담팀장 김대한",
                   "파크로쉬 서울원 보증금 70㎡ 10억 1,000만원부터, 1인 월 생활비 약 286만원부터. 더 그로브·더 사이프레스 1인·2인 월 비용과 계약금 5%·중도금 50%·잔금 45% 납부 예시. 상담 1666-9389. 공식 홈페이지 아님.",
                   "보증금·월 생활비"),
-    "plan.html": ("파크로쉬 서울원 평면 70㎡·73㎡·80㎡ 타입별 안내 | 입주상담사 김대한",
+    "plan.html": ("파크로쉬 서울원 평면 70㎡·73㎡·80㎡ 타입별 안내 | 입주상담팀장 김대한",
                   "파크로쉬 서울원 전용 70·73·80㎡ 세대 수, 보증금, 세대 내부 사진(견본), 무단차·안전손잡이·가전 기본 제공 등 특징. 단지배치도·동호배치도. 공식 홈페이지 아님.",
                   "평면 70·73·80㎡"),
-    "wellness.html": ("파크로쉬 서울원 의료·웰니스 서비스 (서울아산병원 연계·식사·하우스키핑) | 입주상담사 김대한",
+    "wellness.html": ("파크로쉬 서울원 의료·웰니스 서비스 (서울아산병원 연계·식사·하우스키핑) | 입주상담팀장 김대한",
                       "파크로쉬 서울원 단지 내 서울아산병원 건강검진센터(예정), 간호사 24시간 상주, 고메드갤러리아 식사 월 30식, 하우스키핑·컨시어지, 피트니스·사우나·요가존. 공식 홈페이지 아님.",
                       "의료·웰니스 서비스"),
-    "compare.html": ("파크로쉬 서울원 vs VL르웨스트 비교 (보증금·월 비용·의료·입주 시기) | 입주상담사 김대한",
-                     "파크로쉬 서울원과 마곡 VL르웨스트를 같은 기준으로 비교: 보증금, 1인·2인 월 비용, 입주 나이, 의료, 보증금 보호, 입주 시기. 두 곳 모두 상담하는 입주상담사 김대한. 공식 홈페이지 아님.",
+    "compare.html": ("파크로쉬 서울원 vs VL르웨스트 비교 (보증금·월 비용·의료·입주 시기) | 입주상담팀장 김대한",
+                     "파크로쉬 서울원과 마곡 VL르웨스트를 같은 기준으로 비교: 보증금, 1인·2인 월 비용, 입주 나이, 의료, 보증금 보호, 입주 시기. 두 곳 모두 상담하는 입주상담팀장 김대한. 공식 홈페이지 아님.",
                      "VL르웨스트 비교"),
 }
 
@@ -523,7 +523,7 @@ def sub_body(name):
 <div class="acts"><a class="btn b-main" href="index.html#svc-health">건강관리 화면으로</a><a class="btn b-out" href="tel:{PHONE}">전화 상담 {PHONE}</a></div>'''
     if name == "compare.html":
         return f'''<h1 class="h1">파크로쉬 서울원 vs VL르웨스트 비교</h1>
-<p class="lead">두 곳을 모두 상담해 온 입주상담사가 같은 기준으로 정리했습니다. 파크로쉬 서울원은 2028년 입주 예정인 연령 제한 없는 민간임대, VL르웨스트는 지금 운영 중인 만 60세 이상 노인복지주택입니다.</p>
+<p class="lead">두 곳을 모두 상담해 온 입주상담팀장가 같은 기준으로 정리했습니다. 파크로쉬 서울원은 2028년 입주 예정인 연령 제한 없는 민간임대, VL르웨스트는 지금 운영 중인 만 60세 이상 노인복지주택입니다.</p>
 {compare_table()}
 <p class="src">파크로쉬 서울원: {UPDATED} 공개 자료(공식 홈페이지·언론 보도) 기준 · VL르웨스트: <a href="https://xn--vl-rc2iu0tyug3sbwqg18c16iby4a.com/" target="_blank" rel="noopener">마곡롯데vl르웨스트.com</a> 기준. 금액은 최저가이며 층·향·타입별로 다릅니다.</p>
 <h2 class="h2">이런 분께 맞습니다</h2>
@@ -555,7 +555,7 @@ SUB_TPL = '''<!doctype html>
 {header}
 <main id="main" class="subpage"><div class="wrap">
 <nav class="crumb" aria-label="현재 위치"><a href="index.html">파크로쉬 서울원 입주상담</a> › <span>{crumb}</span></nav>
-<p class="badge">입주상담사 김대한 운영 · 공식 홈페이지 아님</p>
+<p class="badge">입주상담팀장 김대한 운영 · 공식 홈페이지 아님</p>
 {body}
 <h2 class="h2">다른 안내 보기</h2>
 <ul class="sublinks">{links}</ul>
@@ -639,7 +639,7 @@ small{{display:block;margin-top:26px;font-size:17px;color:#444}}</style>
 <body>
 <div class="w"><h1>찾으시는 페이지가 없습니다</h1><p>주소가 바뀌었거나 없는 페이지입니다.<br>5초 뒤 첫 화면으로 이동합니다.</p>
 <a class="b" href="tel:{PHONE}">전화 상담 {PHONE}</a><a class="b o" id="rv" href="{BASE_PATH}#visit">방문 예약</a><a class="b o" id="hm" href="{BASE_PATH}">첫 화면으로</a>
-<small>입주상담사 김대한 운영 · 파크로쉬 서울원 공식 홈페이지가 아닙니다.</small></div>
+<small>입주상담팀장 김대한 운영 · 파크로쉬 서울원 공식 홈페이지가 아닙니다.</small></div>
 <script>(function(){{var b=/github\\.io$/.test(location.hostname)?'{BASE_PATH}':'/';document.getElementById('rv').href=b+'#visit';document.getElementById('hm').href=b;setTimeout(function(){{location.replace(b)}},5000)}})();</script>
 </body>
 </html>

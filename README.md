@@ -1,5 +1,5 @@
 # parkroche-seoulone
-파크로쉬 서울원 입주 상담 홈페이지 (입주상담사 김대한 운영, 공식 홈페이지 아님)
+파크로쉬 서울원 입주 상담 홈페이지 (입주상담팀장 김대한 운영, 공식 홈페이지 아님)
 
 주소(임시): https://doha0519-wq.github.io/parkroche-seoulone/
 
